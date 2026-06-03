@@ -2,6 +2,8 @@
 date = '2026-03-22T16:12:17+01:00'
 draft = false
 title = 'NixOS + Retro Games - Launcher pt. 1: Rust project setup'
+tags = ["retro", "rust"]
+
 +++
 
 Continuing from the diagram included in the previous post, it's time to implement the launcher.

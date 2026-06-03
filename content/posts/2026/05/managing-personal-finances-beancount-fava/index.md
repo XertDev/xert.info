@@ -2,9 +2,11 @@
 date = '2026-05-30T20:34:54+02:00'
 draft = false
 title = 'Managing Personal Finances with Beancount and Fava'
+tags = ["beancount", "fava", "python", "svelte"]
 +++
 
 I've been tracking my personal finances for a while now. The challenge is that financial data is usually spread across multiple places. 
+<!--more-->
 
 Banks provide transaction history, brokers track investments, and currency exchange services keep records of exchange transactions. 
 Each institution has its own reporting format and provides different tools to analyze the data.
