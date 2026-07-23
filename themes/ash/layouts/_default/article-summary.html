@@ -1,5 +1,5 @@
 {{ if .Summary }}
 <div class="summary">
-    {{ .Summary }}
+    {{ replaceRE `<sup id="fnref:"*.+</sup>` "" .Summary | safeHTML }}
 </div>
 {{ end }}

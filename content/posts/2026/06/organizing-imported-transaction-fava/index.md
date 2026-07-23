@@ -5,9 +5,9 @@ title = 'Organizing Imported Transactions in Fava'
 tags = ["beancount", "fava", "python"]
 +++
 
-Recently, I wrote a short introduction to Beancount. As I already mentioned there, one of the biggest challenges when using such a tool is importing data from different financial institutions.
+Recently, I wrote a short introduction to Beancount[^beancount]. As I already mentioned there, one of the biggest challenges when using such a tool is importing data from different financial institutions.
 
-Beancount provides a standardized API for writing importers, so creating custom integrations is relatively easy.
+Beancount provides a standardized API[^beangulp] for writing importers, so creating custom integrations is relatively easy.
 <!--more-->
 In my case, I have three sources of data:
 * A bank where I keep my savings account and my current account
@@ -19,7 +19,7 @@ As a result, importing the data itself has never really been a problem.
 
 # The problem with the default importer
 
-For a long time, I used the built-in interface of Fava to import data. 
+For a long time, I used the built-in interface of Fava[^fava] to import data. 
 It is not the most advanced, but it was more than sufficient for my needs.
 {{< image_row caption="Built-in importer" >}}
     {{< image alt="Builtin importer - select file" src="builtin_importer_select.png" fit="550x300">}}
@@ -36,7 +36,7 @@ The natural solution seemed to be to split the transactions into separate files,
 `institution/year/month.bean`
 
 I started looking for an existing solution before implementing it myself.
-The first stop was the Fava documentation where I discovered the `insert-entry` directive.
+The first stop was the Fava documentation where I discovered the `insert-entry`[^insert-entry] directive.
 
 It allows you to add a special entry to a file, instructing Fava to insert matching transactions before that entry.
 
@@ -78,3 +78,10 @@ CONFIG = Config(
 
 The overall workflow remains almost identical to Fava's built-in importer. 
 It still relies on the same importer API, but I no longer have to manually create destination files or reorganize transactions after each import.
+
+If you'd like to try it yourself, you can find the project on GitHub: [fava-import-manager](https://github.com/XertDev/fava-import-manager)
+
+[^beancount]: [Beancount: Double-Entry Accounting from Text Files](https://beancount.github.io/docs/)
+[^fava]: [Fava - web interface for Beancount](https://github.com/beancount/fava)
+[^insert-entry]: [insert-entry - fava directive](https://fava.pythonanywhere.com/example-beancount-file/help/options)
+[^beangulp]: [beangulp - Importers framework for Beancount](https://github.com/beancount/beangulp)
